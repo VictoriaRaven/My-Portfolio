@@ -3,7 +3,7 @@
 [![Language: Français|French(FR)](https://img.shields.io/badge/Language-Français|French(FR)-blue)](https://github.com/VictoriaRaven/My-Portfolio/blob/main/languages/README.fr.md)
 [![Language: Español|Spanish(SP)](https://img.shields.io/badge/Language-Español|Spanish(SP)-orange)](https://github.com/VictoriaRaven/My-Portfolio/blob/main/languages/README.es.md)
 [![Language: Русский|Russian(RU)](https://img.shields.io/badge/Language-Русский|Russian(RU)-red)](https://github.com/VictoriaRaven/My-Portfolio/blob/main/languages/README.ru.md)
-> **Note:** Some translations are automated and may contain inaccuracies. Updated as of 11/05/2026.
+> **Note:** Some translations are automated and may contain inaccuracies. Updated as of 12/20/2026.
 -  🎓 Master of Science — M.S. Cyber Operations — University of Maryland Global Campus (2028) + Graduate Certificate: Digital Forensics & Cyber Investigation (2028)
     - Major: Cyber Operations
     - Minor/Graduate Certificate: Digital Forensics & Cyber Investigation
@@ -19,12 +19,14 @@
         - Upsilon Pi Epsilon Honor Society (UMGC 2025 Chapter)
     - University of Maryland Global Campus (UMGC) President’s List, Adelphi, Maryland | July 2025
     - University of Maryland Global Campus (UMGC) Dean’s List, Adelphi, Maryland | Jan 2024 – Jun 2025
+    - Minor in Business Law for UMGC 2025: [My UMGC LGST BMGT COMM OTHER GitHub Repository](https://github.com/VictoriaRaven/Legal-Studies-Minor-2025-LAW-Projects-Assgn/tree/main)
 - 🎓 Associate of Arts — A.A. Math and Science — Cypress College (2023)
 - 🎓 Associate of Science — A.S. Mathematics — Cypress College (2023)
 - 🎓 Associate of Science — A.S. Physics — Cypress College (2023)
     - Cypress College Dean’s List, Cypress, California | December 2020
     - Cypress College President’s Honor List, Cypress, California | May 2020
     - NASA | NCAS 2022 for Cypress College: [VictoriaRaven's NASA NCAS Experience Community College 2022](https://github.com/VictoriaRaven/NCAS-NASA-missions-personal-CC)
+    - Cypress College CCC 2023: [VictoriaRaven's CCC Assignments 2019-2023 Calculus1-4,Physics1-3,English,Music,Other](https://github.com/VictoriaRaven/NOCCCD-Calculus1-to-4-Physics1-to-3-Or-Other-CCC-Assignments-2019-to-2023)
 -  💻 Departments Focused: Information Technology (IT), Cybersecurity, Full-Stack (Web Development and Security)
 -  🔍🎯 **Specific Topics & Positions I am Interested In:** Computer Science (Full-Stack, Website & Security), Cybersecurity, Information Technology (IT), Digital Forensics, Cybersecurity Investigations, Cyber/IT Analyst, Technical Intelligence, Cybersecurity Threat Work, Vulnerability Analysis, Network Security, Network Exploitation, Cybersecurity and Security for Finance, Computer Science Law, Cybersecurity/IT/Forensics Law Enforcement Officer
 -  🔗 GitHub: [https://github.com/VictoriaRaven](https://github.com/VictoriaRaven)
@@ -65,19 +67,22 @@
        - Developed projects and earned certifications showcased on my GitHub, demonstrating updated technical skills as technology advances.
 - 🔗 All public projects: [Public Repositories](https://github.com/VictoriaRaven?tab=repositories)
 - 🔗 GitHub Contributions (including CMSC Capstone): [My GitHub Contributions](https://github.com/stars/VictoriaRaven/lists/my-contributions-teamwork)
+- 🔗 Minor in Business Law for UMGC 2025: [My UMGC LGST BMGT COMM OTHER GitHub Repository](https://github.com/VictoriaRaven/Legal-Studies-Minor-2025-LAW-Projects-Assgn/tree/main)
 - 🔗 NASA | NCAS 2022 for Cypress College: [VictoriaRaven's NASA NCAS Experience Community College 2023](https://github.com/VictoriaRaven/NCAS-NASA-missions-personal-CC)
+- 🔗Cypress College CCC 2023: [VictoriaRaven's CCC Assignments 2019-2023 Calculus1-4,Physics1-3,English,Music,Other](https://github.com/VictoriaRaven/NOCCCD-Calculus1-to-4-Physics1-to-3-Or-Other-CCC-Assignments-2019-to-2023)
 - *Detailed information about the profile begins below.*
 
 ## Additional Information ONLY for Public Sectors
 - My community college coursework, including the Intersegmental General Education Transfer Curriculum (IGETC), gave me a foundational understanding of criminal justice, psychology, and history, all relevant to law enforcement.
 - My B.S. in Computer Science, with a minor in Law for Business, gave me a foundation in computer science, legal theory, legal systems and institutions, contemporary legal practices, and research and report writing, all relevant to legal studies and law enforcement.
 - My future M.S. in Cyber Operations, along with a graduate certificate in Digital Forensics and Cyber Investigations that I am currently pursuing, will give me valuable knowledge and experience in computer science, information technology, and cybersecurity, and will equip me to prepare professional reports for both IT/cybersecurity professionals and law enforcement personnel.
-- My side hobbies other than gym/weights/running also shows my ability to learn and practice boxing/kickboxing (Limited Working Proficiency), Wing Chun (Elementary Proficiency), and Nerf Toy Firearms (Limited Working Proficiency)
-     - Other "Elementary Proficiency" combat skills I know the techniques, but do not practice often include BJJ, Krav Maga, and Karate.
-     - Overall, All of these "combat / toy firearm skills" are useful in law enforcement or government sectors that require them.
+- My side hobbies other than gym/weights/running also show my ability to learn and practice boxing/kickboxing (Limited Working Proficiency), Wing Chun (Elementary Proficiency), and Nerf Toy Firearms (Limited Working Proficiency)
+     - Other "Elementary Proficiency" combat skills I know the techniques for, but do not practice often, include BJJ, Krav Maga, and Karate.
+     - Overall, all of these "combat/toy firearm skills" are useful in law enforcement or government sectors that require them.
 - As for languages, I understand French (Limited Working Proficiency), Russian(Elementary Proficiency), and Spanish (Elementary Proficiency), (mostly French and Russian), which are useful in legal studies and law enforcement.
-- You can also find my NASA NCAS related to My Community college and how it also correlates to government. My repo is here: [VictoriaRaven's NASA NCAS Experience Community College 2022](https://github.com/VictoriaRaven/NCAS-NASA-missions-personal-CC)
-- You can also find my 2025 UMGC Minor in Business Law, Legal Studies, Communications, Federal Courts (law and law enforcement) and Criminal Justice writings in this repository here: [My UMGC LGST BMGT COMM OTHER GitHub Repository](https://github.com/VictoriaRaven/Legal-Studies-Minor-2025-LAW-Projects-Assgn/tree/main)
+- Minor in Business Law for UMGC 2025: [My UMGC LGST BMGT COMM OTHER GitHub Repository](https://github.com/VictoriaRaven/Legal-Studies-Minor-2025-LAW-Projects-Assgn/tree/main)
+- NASA | NCAS 2022 for Cypress College: [VictoriaRaven's NASA NCAS Experience Community College 2023](https://github.com/VictoriaRaven/NCAS-NASA-missions-personal-CC)
+- Cypress College CCC 2023: [VictoriaRaven's CCC Assignments 2019-2023 Calculus1-4,Physics1-3,English,Music,Other](https://github.com/VictoriaRaven/NOCCCD-Calculus1-to-4-Physics1-to-3-Or-Other-CCC-Assignments-2019-to-2023)
 - [Refer to this link for **My GitHub Profile**](https://github.com/VictoriaRaven/My-Portfolio)
 - [Refer to the **table of contents** of my profile](https://github.com/VictoriaRaven/My-Portfolio?tab=readme-ov-file#table-of-contents)
 
@@ -92,8 +97,9 @@
 - CompTIA Network+ (Currently Working on Passing Exam N009; Completed UDEMY/UMGC Course)
 - COMPTIA Network+ N008 Course: uCertify Profile Certificate (UMGC): [uCertify Network+ Course](https://umgc.ucertify.com/my/resume.php?user=347163512f6470586f47616339645937325a324e7a513d3d/Victoria-Lee)
 - CompTIA Security+ (Currently working on passing the Exam; Completed Google Cybersecurity Course, which is relevant for this.)
+- 
 ### Professional Certifications with ACE CREDIT for Coursework
--**Notice:** *The American Council on Education (ACE) is a coordinating body for colleges and universities in the United States. ACE evaluates courses and programs to determine whether they meet collegiate learning outcomes, and provides recommendations on the show the level, credit hours, and course subject for transfer credit.*
+-**Notice:** *The American Council on Education (ACE) is a coordinating body for colleges and universities in the United States. ACE evaluates courses and programs to determine whether they meet collegiate learning outcomes, and provides recommendations on the level, credit hours, and course subject for transfer credit.*
 - **CS50x Certificate** - ACE Credit Unit: 4 credits - edX and HarvardX (Harvard University)
     - [Translator Language Dictionary Application - CS50 Final Project Capstone](https://github.com/VictoriaRaven/Translator-Language-Dictionary-App)
     - [CS50 OthallMinor Code combat/toy Language Dictionary Application - CS50 Final Project Capstone](https://github.com/VictoriaRaven/CS50_Edx_Projects_Harvard)
@@ -198,8 +204,12 @@ These projects best reflect my technical ability, growth, and readiness for indu
 ### Law & Professional Studies (M.S. & B.S.)
 - Law for Business (Minor)
 - Ethics & Professional Responsibility
+- Minor in Business Law for UMGC 2025: [My UMGC LGST BMGT COMM OTHER GitHub Repository](https://github.com/VictoriaRaven/Legal-Studies-Minor-2025-LAW-Projects-Assgn/tree/main)
 ## Previous / Old Coursework (Community College ASSOCIATES (3 Associate Degrees), and M.S. & B.S.)
 Some repositories remain private to comply with academic integrity policies.
+- Cypress College CCC 2023: [VictoriaRaven's CCC Assignments 2019-2023 Calculus1-4,Physics1-3,English,Music,Other](https://github.com/VictoriaRaven/NOCCCD-Calculus1-to-4-Physics1-to-3-Or-Other-CCC-Assignments-2019-to-2023)
+- Cypress College connected to my legal studies minor UMGC 2025: [Other-Work-Related-Certs-Legal-Studies2025-Minor](https://github.com/VictoriaRaven/Legal-Studies-Minor-2025-LAW-Projects-Assgn/tree/main/Other-Work-Related-Certs)
+
 ### Topics Covered
 - Java, Python, C++, C
 - Web Development Fundamentals
@@ -223,8 +233,9 @@ Some repositories remain private to comply with academic integrity policies.
 - French (Limited Working Proficiency; working toward Professional Working Proficiency & Full Professional Proficiency)
 - Spanish (Elementary Proficiency)
 - Russian (Elementary Proficiency)
-   - **NOTE:** Due to my courses and work-life balance overload, I have interchanged and swapped Russian and Spanish often on my resume, as I know I will not be 100% fluent, but at least beginner.
+   - **NOTE:** Due to my courses and work-life balance overload, I have interchanged and swapped Russian and Spanish often on my resume, as I know I will not be 100% fluent, but at least a beginner.
 ### Personality & Work Ethic
+
 - I love working independently or as a team (teamwork/dependently), and making positive impacts on the company's goals/ethos or communities.
 - I love learning about different cultures and staying up to date with CS trends, using Git, and Law/Criminal Justice hybrids with CS.
 - My hobbies include, Gym/MMA(boxing, kickboxing, Karate, BJJ), Nerf Guns to practice toy firearms, outdoors, fashion, reading (non-fiction), coding, playing games, making music, cooking, learning about different cultures, and language learning.
@@ -233,12 +244,6 @@ Some repositories remain private to comply with academic integrity policies.
 - My goal (if positioned as a leader) is to not only be direct, but also to teach others, be a good listener, adjust to other communication styles, like constructive feedback rather than blaming someone, and make teamwork successful (taking time to teach my team).
 - I love to help others and bring a positive impact to my work and experiences to show that I care for my team.
   - I want each of my members to not only be a part of the team, but also to grow their skills and traits, no matter what level they are at (Intro, Intermediate, Advanced)
-    - Communication theory states: Direct communication involves explicit and straightforward expression, while Indirect communication relies on nuances, implications, passive aggressiveness, and nonverbal cues.
-      - [Direct v. Indirect Examples](https://www.indeed.com/career-advice/career-development/direct-communication)
-      - [Assertive v. Passive v. Aggressive](https://youtu.be/KmrokQdsjTA?feature=shared)
-      - [Direct v. Indirect based on Countries/Cultures: YouTube Video 1](https://youtu.be/0W9iLrfyq20?si=9dHIS2LGlFsGASew)
-      - [Direct v. Indirect based on Countries/Cultures: YouTube Video 2](https://youtu.be/ZjwiX6KNAHE?feature=shared&t=229)
-      - [Direct v. Indirect based on Countries/Cultures: YouTube Video 3](https://youtu.be/qKViQSnW-UA?si=fBhuKTvSY6Wy9VXX)
 
 ## Overall
 This portfolio reflects my technical skills, ethics, communication style, and compatibility with professional team environments.
