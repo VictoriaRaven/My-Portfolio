@@ -176,12 +176,6 @@ These projects best reflect my technical ability, growth, and readiness for indu
 ### NASA | NCAS 2022 for Cypress College, group-based, real extracurricular activity to participate with NASA at my Cypress Community College in 2022:
 - [VictoriaRaven's NASA NCAS Experience Community College 2023](https://github.com/VictoriaRaven/NCAS-NASA-missions-personal-CC)
 - Government-related: NASA Community College Aerospace Scholars (NCAS) | Apr–Aug 2022. Participated in NASA research simulations, managed a $609.5M project budget, performed risk assessment and resource planning, and collaborated with multidisciplinary teams to meet mission objectives.
-## Education — University of Maryland Global Campus
-- University of Maryland Global Campus (UMGC), M.S. Cyber Operations (2028) + Graduate Certificate: Digital Forensics & Cyber Investigation (2028)
-- University of Maryland Global Campus (UMGC), B.S. Computer Science with Minor in Law for Business (2025)
-- Associate of Arts — A.A. Math and Science — Cypress College (2023)
-- Associate of Science — A.S. Mathematics — Cypress College (2023)
-- Associate of Science — A.S. Physics — Cypress College (2023)
 ## UMGC Coursework for both M.S. & B.S. Degrees (Will Update and Ongoing):
 ### Computer Science (M.S. & B.S.)
 - Object-Oriented Programming
@@ -209,7 +203,6 @@ These projects best reflect my technical ability, growth, and readiness for indu
 Some repositories remain private to comply with academic integrity policies.
 - Cypress College CCC 2023: [VictoriaRaven's CCC Assignments 2019-2023 Calculus1-4,Physics1-3,English,Music,Other](https://github.com/VictoriaRaven/NOCCCD-Calculus1-to-4-Physics1-to-3-Or-Other-CCC-Assignments-2019-to-2023)
 - Cypress College connected to my legal studies minor UMGC 2025: [Other-Work-Related-Certs-Legal-Studies2025-Minor](https://github.com/VictoriaRaven/Legal-Studies-Minor-2025-LAW-Projects-Assgn/tree/main/Other-Work-Related-Certs)
-
 ### Topics Covered
 - Java, Python, C++, C
 - Web Development Fundamentals
@@ -228,14 +221,7 @@ Some repositories remain private to comply with academic integrity policies.
     - **View Bade Validation Credly:** [Google Cybersecurity Professional Certificate Badge - Credly](https://www.credly.com/badges/13428837-66ba-40f6-9a44-4c21c0e18742)
 - **z/OS Mainframe Practitioner:** [![z/OS Mainframe Practitioner - Coursera](https://img.shields.io/badge/Coursera-zOSmainframe-yellow)](https://coursera.org/share/6d9495558399ec2257ebe447ae9d5338)
 - **COMPTIA Network+ N008 Course: uCertify Profile Certificate (UMGC):** [uCertify](https://umgc.ucertify.com/my/resume.php?user=347163512f6470586f47616339645937325a324e7a513d3d/Victoria-Lee)
-## About Me
-### Languages
-- French (Limited Working Proficiency; working toward Professional Working Proficiency & Full Professional Proficiency)
-- Spanish (Elementary Proficiency)
-- Russian (Elementary Proficiency)
-   - **NOTE:** Due to my courses and work-life balance overload, I have interchanged and swapped Russian and Spanish often on my resume, as I know I will not be 100% fluent, but at least a beginner.
-### Personality & Work Ethic
-
+## About My Personality & Work Ethic
 - I love working independently or as a team (teamwork/dependently), and making positive impacts on the company's goals/ethos or communities.
 - I love learning about different cultures and staying up to date with CS trends, using Git, and Law/Criminal Justice hybrids with CS.
 - My hobbies include, Gym/MMA(boxing, kickboxing, Karate, BJJ), Nerf Guns to practice toy firearms, outdoors, fashion, reading (non-fiction), coding, playing games, making music, cooking, learning about different cultures, and language learning.
